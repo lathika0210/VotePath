@@ -1,0 +1,8 @@
+.git
+.gitignore
+node_modules/
+client/node_modules/
+server/node_modules/
+# Do NOT ignore client/dist or Dockerfile
+!client/dist/
+!Dockerfile

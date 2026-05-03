@@ -1,0 +1,16 @@
+node_modules
+client/node_modules
+server/node_modules
+.git
+.vscode
+.gitignore
+Dockerfile
+docker-compose.yml
+README.md
+task.md
+implementation_plan.md
+walkthrough.md
+debug-gemini.js
+list-models.js
+test-v1.js
+test-latest.js

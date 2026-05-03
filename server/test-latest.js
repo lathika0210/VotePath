@@ -1,0 +1,16 @@
+require('dotenv').config();
+const { GoogleGenerativeAI } = require('@google/generative-ai');
+
+async function testLatest() {
+  const genAI = new GoogleGenerativeAI(process.env.GEMINI_API_KEY);
+  try {
+    const model = genAI.getGenerativeModel({ model: "gemini-1.5-flash-latest" });
+    const result = await model.generateContent("Hi");
+    const response = await result.response;
+    console.log("Success with flash-latest:", response.text());
+  } catch (e) {
+    console.error("Error with flash-latest:", e.status, e.message);
+  }
+}
+
+testLatest();
